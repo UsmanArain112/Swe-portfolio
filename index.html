@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Muhammad Usman | Portfolio</title>
+  <title>Muhammad Usman · 2K24/SWE/112</title>
   <style>
     * {
       box-sizing: border-box;
@@ -11,156 +11,297 @@
       padding: 0;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background-color: #f4f6f9;
-      color: #1e293b;
-      line-height: 1.6;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #ffffff;
+      color: #111827;
+      line-height: 1.65;
     }
 
-    header {
-      background: linear-gradient(135deg, #0f172a, #0b57d0);
-      color: #ffffff;
-      padding: 36px 20px;
-      text-align: center;
+    /* Top Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      background-color: #ffffff;
+      border-bottom: 1px solid #e5e7eb;
+      z-index: 100;
     }
 
-    header h1 {
-      font-size: 32px;
-      margin-bottom: 8px;
+    .nav-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
     }
 
-    header p {
-      font-size: 15px;
-      color: #e2e8f0;
+    .brand {
+      font-size: 16px;
+      font-weight: 500;
+      color: #111827;
     }
 
-    .badge {
-      display: inline-block;
-      margin-top: 10px;
-      background: rgba(255, 255, 255, 0.16);
-      padding: 5px 12px;
-      border-radius: 20px;
+    .brand span {
+      color: #6b7280;
       font-size: 13px;
-      font-weight: 600;
+      font-weight: 400;
+      margin-left: 6px;
     }
 
-    .container {
-      max-width: 820px;
-      margin: 24px auto;
-      padding: 0 16px;
-    }
-
-    .card {
+    .menu-btn {
       background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 10px;
-      padding: 22px;
-      margin-bottom: 18px;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      padding: 6px 14px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #111827;
+      cursor: pointer;
     }
 
-    .card h2 {
-      font-size: 20px;
-      color: #0f172a;
-      border-bottom: 2px solid #0b57d0;
-      display: inline-block;
-      padding-bottom: 4px;
-      margin-bottom: 14px;
+    .menu-btn:hover {
+      background-color: #f9fafb;
     }
 
-    .card p {
-      color: #475569;
+    .dropdown-menu {
+      display: none;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 20px 14px;
+      border-bottom: 1px solid #e5e7eb;
+      background-color: #ffffff;
+    }
+
+    .dropdown-menu.open {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .dropdown-menu a {
+      text-decoration: none;
+      color: #374151;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .dropdown-menu a:hover {
+      color: #0b57d0;
+    }
+
+    /* Main Content Container */
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 48px 0 36px;
+    }
+
+    .kicker {
+      color: #0b57d0;
       font-size: 15px;
+      font-weight: 500;
       margin-bottom: 10px;
     }
 
-    .skills-list {
+    .hero h1 {
+      font-size: 42px;
+      font-weight: 700;
+      color: #111827;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #4b5563;
+      max-width: 620px;
+      margin-bottom: 24px;
+    }
+
+    .btn-group {
       display: flex;
+      gap: 12px;
       flex-wrap: wrap;
-      gap: 8px;
-      list-style: none;
     }
 
-    .skills-list li {
-      background: #eff6ff;
-      color: #0b57d0;
-      font-weight: 600;
-      font-size: 13px;
-      padding: 6px 12px;
-      border-radius: 16px;
-    }
-
-    .btn {
+    .btn-primary {
       display: inline-block;
-      background: #0b57d0;
+      background-color: #0b57d0;
       color: #ffffff;
       text-decoration: none;
-      padding: 10px 18px;
+      padding: 11px 20px;
       border-radius: 6px;
-      font-weight: 600;
       font-size: 14px;
-      margin-top: 6px;
-      margin-right: 8px;
+      font-weight: 500;
+      border: 1px solid #0b57d0;
     }
 
-    .btn:hover {
-      background: #0842a0;
+    .btn-primary:hover {
+      background-color: #0842a0;
+      border-color: #0842a0;
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      background-color: #ffffff;
+      color: #111827;
+      text-decoration: none;
+      padding: 11px 20px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 500;
+      border: 1px solid #d1d5db;
+    }
+
+    .btn-secondary:hover {
+      background-color: #f9fafb;
+    }
+
+    /* Sections */
+    .section {
+      padding: 28px 0 40px;
+    }
+
+    .section h2 {
+      font-size: 26px;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 18px;
+      letter-spacing: -0.01em;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+    }
+
+    .card h3 {
+      font-size: 18px;
+      font-weight: 600;
+      color: #111827;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 16px;
+      color: #4b5563;
+      line-height: 1.65;
+    }
+
+    .meta-line {
+      margin-top: 12px;
+      font-size: 14px;
+      color: #6b7280;
     }
 
     footer {
+      max-width: 720px;
+      margin: 20px auto 0;
+      padding: 24px 20px 36px;
+      border-top: 1px solid #e5e7eb;
+      font-size: 14px;
+      color: #6b7280;
       text-align: center;
-      color: #64748b;
-      font-size: 13px;
-      padding: 20px 10px 32px;
     }
   </style>
 </head>
 <body>
 
-  <header>
-    <h1>Muhammad Usman</h1>
-    <p>BS Software Engineering · University of Sindh, Jamshoro</p>
-    <div class="badge">Roll No: 2K24/SWE/112</div>
-  </header>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="brand">Muhammad Usman <span>2K24/SWE/112</span></div>
+      <button class="menu-btn" type="button" onclick="toggleMenu()">Menu</button>
+    </div>
+    <div class="dropdown-menu" id="navMenu">
+      <a href="#about" onclick="closeMenu()">About Me</a>
+      <a href="#projects" onclick="closeMenu()">Projects</a>
+      <a href="#contact" onclick="closeMenu()">Contact Me</a>
+    </div>
+  </nav>
 
-  <div class="container">
-    <div class="card">
+  <main class="container">
+    <section class="hero">
+      <div class="kicker">BS Software Engineering · University of Sindh, Jamshoro</div>
+      <h1>Muhammad Usman</h1>
+      <p>
+        Software Engineering student (Roll No: 2K24/SWE/112) focusing on C++, OpenMP parallel programming, and clean web fundamentals.
+      </p>
+      <div class="btn-group">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-secondary">Contact Me</a>
+      </div>
+    </section>
+
+    <section class="section" id="about">
       <h2>About Me</h2>
-      <p>
-        I am a final-year BS Software Engineering student at the University of Sindh, Jamshoro, focused on parallel and distributed computing, C++ programming, and clean web development.
-      </p>
-    </div>
+      <div class="card">
+        <h3>Background</h3>
+        <p>
+          I am studying BS Software Engineering at the University of Sindh, Jamshoro. Alongside university coursework, I spend regular time practicing C++, OpenMP, and clean web development to build practical programming and deployment habits.
+        </p>
+      </div>
+    </section>
 
-    <div class="card">
-      <h2>Skills</h2>
-      <ul class="skills-list">
-        <li>C++</li>
-        <li>OpenMP</li>
-        <li>HTML5</li>
-        <li>CSS3</li>
-        <li>JavaScript</li>
-        <li>Git &amp; GitHub</li>
-        <li>Vercel</li>
-      </ul>
-    </div>
+    <section class="section" id="projects">
+      <h2>Projects &amp; Coursework</h2>
+      <div class="card">
+        <h3>Personal Portfolio Website</h3>
+        <p>
+          Clean, responsive personal portfolio built with HTML and CSS and deployed on Vercel via GitHub.
+        </p>
+        <div class="meta-line">HTML · CSS · GitHub · Vercel</div>
+      </div>
+      <div class="card">
+        <h3>Parallel &amp; Distributed Computing Labs</h3>
+        <p>
+          C++ and OpenMP lab exercises focused on multi-threaded execution, performance improvement, and structured documentation.
+        </p>
+        <div class="meta-line">C++ · OpenMP · Dev-C++</div>
+      </div>
+    </section>
 
-    <div class="card">
-      <h2>Coursework &amp; Projects</h2>
-      <p>
-        <strong>Course:</strong> SE24-514 — Parallel and Distributed Computing (Instructor: Sir Junaid Javed Korai)
-      </p>
-      <p>
-        Academic portfolio and parallel computing lab exercises organized for clean presentation and cloud deployment.
-      </p>
-      <a href="https://swe-portfolio-rho.vercel.app" target="_blank" class="btn">Live Portfolio</a>
-      <a href="https://github.com/UsmanArain112/Swe-portfolio" target="_blank" class="btn">GitHub Repo</a>
-    </div>
-  </div>
+    <section class="section" id="contact">
+      <h2>Contact Me</h2>
+      <div class="card">
+        <h3>Get in Touch</h3>
+        <p>
+          Department of Software Engineering, University of Sindh, Jamshoro, Sindh, Pakistan.
+        </p>
+        <div class="meta-line">Roll No: 2K24/SWE/112 · Muhammad Usman</div>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    © 2026 Muhammad Usman (2K24/SWE/112) · University of Sindh, Jamshoro
+    Muhammad Usman · 2K24/SWE/112 · BS Software Engineering, University of Sindh, Jamshoro
   </footer>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById("navMenu");
+      menu.classList.toggle("open");
+    }
+
+    function closeMenu() {
+      const menu = document.getElementById("navMenu");
+      menu.classList.remove("open");
+    }
+  </script>
 
 </body>
 </html>
